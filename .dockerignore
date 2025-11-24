@@ -1,0 +1,11 @@
+# .dockerignore - voorkomt kopie van onnodige files
+node_modules/          # Dependencies worden toch opnieuw geïnstalleerd
+.git/                  # Git history niet nodig in container
+.env                   # Secrets niet in image!
+*.log                  # Log files niet nodig
+.DS_Store              # Mac system files
+coverage/              # Test coverage reports
+.vscode/               # Editor settings
+README.md              # (optioneel) documentatie
+Dockerfile             # Het Dockerfile zelf
+.dockerignore          # Dit bestand zelf
